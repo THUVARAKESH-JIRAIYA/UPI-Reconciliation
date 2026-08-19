@@ -1,0 +1,10 @@
+{
+  "name": "upi-reconcile-parent",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix UPI-Reconciliation-main run dev",
+    "build": "npm --prefix UPI-Reconciliation-main run build",
+    "start": "npm --prefix UPI-Reconciliation-main run start",
+    "lint": "npm --prefix UPI-Reconciliation-main run lint"
+  }
+}
